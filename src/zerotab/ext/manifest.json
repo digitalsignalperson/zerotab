@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "zerotab",
+  "version": "0.1.0",
+  "description": "Runs browser API calls that the local zerotab host sends.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvKf9Wd8ou6JsinGf/n/XfhJ0NOVUszf6BEImglzmGCaO1Cb4b/D+CnOFvq0g7HsTkA98xE4tEagf+NmIsvSe6hBRwh75WKgPCRdhAXH0xHCmuVXFUFpct347AURbXUMkS6MbWwd9+XkGUyRx7S5QuoD9NFxYCM4Sn/FqD+FVNVEJNw23Ff3qwrch5HyYMA26biKInCZKUJMI//WcuyYhDNx6aW2ujvrnpVYjfZRY3gruFY7wYGSYUvSi0xW5WPt32usZeEotFOI1wlEm8dAMSaQM0fJFkOaaWM+Uaw4e9uuBzSektrQpDDro8KzBxlU/Jh4OxO/K0BFqysWElzq9uwIDAQAB",
+  "background": {
+    "service_worker": "bg.js",
+    "scripts": [
+      "bg.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zerotab@localhost",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "nativeMessaging",
+    "tabs",
+    "tabGroups",
+    "bookmarks",
+    "sessions",
+    "history",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
